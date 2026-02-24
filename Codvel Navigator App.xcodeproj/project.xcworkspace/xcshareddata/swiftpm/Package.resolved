@@ -1,0 +1,15 @@
+{
+  "originHash" : "d1d89b95b867c300a0b2d0876e8747bdb3ea77cb9c63ab6333273aa8cf45ae58",
+  "pins" : [
+    {
+      "identity" : "codvel_navigator",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Codvel-Technologies/Codvel_Navigator",
+      "state" : {
+        "branch" : "main",
+        "revision" : "13ee9ad678e30bdcd949a839a2edfa750299b6d7"
+      }
+    }
+  ],
+  "version" : 3
+}

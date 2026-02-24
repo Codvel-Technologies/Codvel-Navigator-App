@@ -9,9 +9,16 @@ import SwiftUI
 
 @main
 struct Codvel_Navigator_AppApp: App {
+    // MARK: - Properties
+    @State private var appManager = AppManager()
+    @State private var authManager = AuthManager()
+    
+    // MARK: - Content
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            AppEntry()
+                .environment(appManager)
+                .environment(authManager)
         }
     }
 }

@@ -6,23 +6,48 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		8123BC8A2F4DB72600F8A9C7 /* Codvel_Navigator_AppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8123BC892F4DB72600F8A9C7 /* Codvel_Navigator_AppApp.swift */; };
+		8123BC8C2F4DB72600F8A9C7 /* AppEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8123BC8B2F4DB72600F8A9C7 /* AppEntry.swift */; };
+		8123BC8E2F4DB72700F8A9C7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8123BC8D2F4DB72700F8A9C7 /* Assets.xcassets */; };
+		8123BC982F4DB78800F8A9C7 /* AppManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8123BC972F4DB78800F8A9C7 /* AppManager.swift */; };
+		8123BC9B2F4DB7C400F8A9C7 /* Codvel_Navigator in Frameworks */ = {isa = PBXBuildFile; productRef = 8123BC9A2F4DB7C400F8A9C7 /* Codvel_Navigator */; };
+		8123BCA02F4DB80000F8A9C7 /* ReadMe-Navigator.md in Resources */ = {isa = PBXBuildFile; fileRef = 8123BC9D2F4DB80000F8A9C7 /* ReadMe-Navigator.md */; };
+		8123BCA12F4DB80000F8A9C7 /* Path_Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8123BC9E2F4DB80000F8A9C7 /* Path_Config.swift */; };
+		8123BCA22F4DB80000F8A9C7 /* Route_Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8123BC9F2F4DB80000F8A9C7 /* Route_Config.swift */; };
+		8123BCA62F4DB86200F8A9C7 /* Screen3.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8123BCA52F4DB86200F8A9C7 /* Screen3.swift */; };
+		8123BCA72F4DB86200F8A9C7 /* HomeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8123BCA32F4DB86200F8A9C7 /* HomeScreen.swift */; };
+		8123BCA82F4DB86200F8A9C7 /* Screen2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8123BCA42F4DB86200F8A9C7 /* Screen2.swift */; };
+		8123BCAA2F4DB9A600F8A9C7 /* AuthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8123BCA92F4DB9A600F8A9C7 /* AuthManager.swift */; };
+		8123BCAE2F4DB9D200F8A9C7 /* AuthState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8123BCAD2F4DB9D200F8A9C7 /* AuthState.swift */; };
+		8123BCB32F4DBB7C00F8A9C7 /* GuestScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8123BCB22F4DBB7C00F8A9C7 /* GuestScreen.swift */; };
+		8123BCB52F4DBD9D00F8A9C7 /* OnboardingScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8123BCB42F4DBD9D00F8A9C7 /* OnboardingScreen.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		8123BC862F4DB72600F8A9C7 /* Codvel Navigator App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Codvel Navigator App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8123BC892F4DB72600F8A9C7 /* Codvel_Navigator_AppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Codvel_Navigator_AppApp.swift; sourceTree = "<group>"; };
+		8123BC8B2F4DB72600F8A9C7 /* AppEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEntry.swift; sourceTree = "<group>"; };
+		8123BC8D2F4DB72700F8A9C7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8123BC972F4DB78800F8A9C7 /* AppManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppManager.swift; sourceTree = "<group>"; };
+		8123BC9D2F4DB80000F8A9C7 /* ReadMe-Navigator.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "ReadMe-Navigator.md"; sourceTree = "<group>"; };
+		8123BC9E2F4DB80000F8A9C7 /* Path_Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Path_Config.swift; sourceTree = "<group>"; };
+		8123BC9F2F4DB80000F8A9C7 /* Route_Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Route_Config.swift; sourceTree = "<group>"; };
+		8123BCA32F4DB86200F8A9C7 /* HomeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeScreen.swift; sourceTree = "<group>"; };
+		8123BCA42F4DB86200F8A9C7 /* Screen2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Screen2.swift; sourceTree = "<group>"; };
+		8123BCA52F4DB86200F8A9C7 /* Screen3.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Screen3.swift; sourceTree = "<group>"; };
+		8123BCA92F4DB9A600F8A9C7 /* AuthManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthManager.swift; sourceTree = "<group>"; };
+		8123BCAD2F4DB9D200F8A9C7 /* AuthState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthState.swift; sourceTree = "<group>"; };
+		8123BCB22F4DBB7C00F8A9C7 /* GuestScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuestScreen.swift; sourceTree = "<group>"; };
+		8123BCB42F4DBD9D00F8A9C7 /* OnboardingScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingScreen.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		8123BC882F4DB72600F8A9C7 /* Codvel Navigator App */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "Codvel Navigator App";
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		8123BC832F4DB72600F8A9C7 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8123BC9B2F4DB7C400F8A9C7 /* Codvel_Navigator in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,7 +57,7 @@
 		8123BC7D2F4DB72600F8A9C7 = {
 			isa = PBXGroup;
 			children = (
-				8123BC882F4DB72600F8A9C7 /* Codvel Navigator App */,
+				8123BC942F4DB75A00F8A9C7 /* Codvel Navigator App */,
 				8123BC872F4DB72600F8A9C7 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +68,91 @@
 				8123BC862F4DB72600F8A9C7 /* Codvel Navigator App.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		8123BC942F4DB75A00F8A9C7 /* Codvel Navigator App */ = {
+			isa = PBXGroup;
+			children = (
+				8123BC892F4DB72600F8A9C7 /* Codvel_Navigator_AppApp.swift */,
+				8123BC9C2F4DB7EB00F8A9C7 /* Configs */,
+				8123BC962F4DB77C00F8A9C7 /* Managers */,
+				8123BC952F4DB76F00F8A9C7 /* Views */,
+				8123BCAB2F4DB9C100F8A9C7 /* Enums */,
+				8123BCAC2F4DB9C700F8A9C7 /* Resources */,
+			);
+			path = "Codvel Navigator App";
+			sourceTree = "<group>";
+		};
+		8123BC952F4DB76F00F8A9C7 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				8123BC8B2F4DB72600F8A9C7 /* AppEntry.swift */,
+				8123BCB02F4DBB4200F8A9C7 /* Onboarding */,
+				8123BCB12F4DBB4900F8A9C7 /* Guest */,
+				8123BCAF2F4DBB3C00F8A9C7 /* Main */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		8123BC962F4DB77C00F8A9C7 /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				8123BC972F4DB78800F8A9C7 /* AppManager.swift */,
+				8123BCA92F4DB9A600F8A9C7 /* AuthManager.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		8123BC9C2F4DB7EB00F8A9C7 /* Configs */ = {
+			isa = PBXGroup;
+			children = (
+				8123BC9D2F4DB80000F8A9C7 /* ReadMe-Navigator.md */,
+				8123BC9E2F4DB80000F8A9C7 /* Path_Config.swift */,
+				8123BC9F2F4DB80000F8A9C7 /* Route_Config.swift */,
+			);
+			path = Configs;
+			sourceTree = "<group>";
+		};
+		8123BCAB2F4DB9C100F8A9C7 /* Enums */ = {
+			isa = PBXGroup;
+			children = (
+				8123BCAD2F4DB9D200F8A9C7 /* AuthState.swift */,
+			);
+			path = Enums;
+			sourceTree = "<group>";
+		};
+		8123BCAC2F4DB9C700F8A9C7 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8123BC8D2F4DB72700F8A9C7 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		8123BCAF2F4DBB3C00F8A9C7 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				8123BCA32F4DB86200F8A9C7 /* HomeScreen.swift */,
+				8123BCA42F4DB86200F8A9C7 /* Screen2.swift */,
+				8123BCA52F4DB86200F8A9C7 /* Screen3.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		8123BCB02F4DBB4200F8A9C7 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				8123BCB42F4DBD9D00F8A9C7 /* OnboardingScreen.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		8123BCB12F4DBB4900F8A9C7 /* Guest */ = {
+			isa = PBXGroup;
+			children = (
+				8123BCB22F4DBB7C00F8A9C7 /* GuestScreen.swift */,
+			);
+			path = Guest;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -60,11 +170,9 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				8123BC882F4DB72600F8A9C7 /* Codvel Navigator App */,
-			);
 			name = "Codvel Navigator App";
 			packageProductDependencies = (
+				8123BC9A2F4DB7C400F8A9C7 /* Codvel_Navigator */,
 			);
 			productName = "Codvel Navigator App";
 			productReference = 8123BC862F4DB72600F8A9C7 /* Codvel Navigator App.app */;
@@ -94,6 +202,9 @@
 			);
 			mainGroup = 8123BC7D2F4DB72600F8A9C7;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				8123BC992F4DB7C400F8A9C7 /* XCRemoteSwiftPackageReference "Codvel_Navigator" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 8123BC872F4DB72600F8A9C7 /* Products */;
 			projectDirPath = "";
@@ -109,6 +220,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8123BCA02F4DB80000F8A9C7 /* ReadMe-Navigator.md in Resources */,
+				8123BC8E2F4DB72700F8A9C7 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +232,18 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8123BC982F4DB78800F8A9C7 /* AppManager.swift in Sources */,
+				8123BCAA2F4DB9A600F8A9C7 /* AuthManager.swift in Sources */,
+				8123BCB32F4DBB7C00F8A9C7 /* GuestScreen.swift in Sources */,
+				8123BC8C2F4DB72600F8A9C7 /* AppEntry.swift in Sources */,
+				8123BCA62F4DB86200F8A9C7 /* Screen3.swift in Sources */,
+				8123BCA72F4DB86200F8A9C7 /* HomeScreen.swift in Sources */,
+				8123BCA82F4DB86200F8A9C7 /* Screen2.swift in Sources */,
+				8123BC8A2F4DB72600F8A9C7 /* Codvel_Navigator_AppApp.swift in Sources */,
+				8123BCB52F4DBD9D00F8A9C7 /* OnboardingScreen.swift in Sources */,
+				8123BCAE2F4DB9D200F8A9C7 /* AuthState.swift in Sources */,
+				8123BCA12F4DB80000F8A9C7 /* Path_Config.swift in Sources */,
+				8123BCA22F4DB80000F8A9C7 /* Route_Config.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -262,9 +387,8 @@
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 26.2;
@@ -274,13 +398,14 @@
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator xros xrsimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,7";
 				XROS_DEPLOYMENT_TARGET = 26.2;
 			};
 			name = Debug;
@@ -306,9 +431,8 @@
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 26.2;
@@ -318,13 +442,14 @@
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator xros xrsimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,7";
 				XROS_DEPLOYMENT_TARGET = 26.2;
 			};
 			name = Release;
@@ -351,6 +476,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8123BC992F4DB7C400F8A9C7 /* XCRemoteSwiftPackageReference "Codvel_Navigator" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Codvel-Technologies/Codvel_Navigator";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8123BC9A2F4DB7C400F8A9C7 /* Codvel_Navigator */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8123BC992F4DB7C400F8A9C7 /* XCRemoteSwiftPackageReference "Codvel_Navigator" */;
+			productName = Codvel_Navigator;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 8123BC7E2F4DB72600F8A9C7 /* Project object */;
 }
